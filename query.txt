@@ -1,1 +1,1 @@
-in:inbox is:unread newer_than:10d (subject:("your registration on natugena.de" OR "kent state university account registration") OR from:(recommendations1@))
+in:inbox is:unread newer_than:10d 
